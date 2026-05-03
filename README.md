@@ -77,3 +77,8 @@ Recall   : 0.9193 /
 F1-Score : 0.9187</b>
 
 ShuffleNetV2 모델의 작은 capacity는 유지한 채, ResNet-18 모델과 거의 유사한 성능을 달성하였습니다.
+
+
+## DEMO
+
+여기에서 직접 모델을 테스트해보실 수 있습니다: [데모 페이지 바로가기](https://pokemonclassifier-jinhyeokryu.streamlit.app/)
