@@ -2,3 +2,4 @@ models/*
 models/**
 !models/shufflenet_KD.pth
 *.txt
+!requirements.txt
