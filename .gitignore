@@ -1,0 +1,4 @@
+models/*
+models/**
+!models/shufflenet_KD.pth
+*.txt
