@@ -81,10 +81,10 @@ ShuffleNetV2 모델의 작은 capacity는 유지한 채, ResNet-18 모델과 거
 ## 정리
 | Experiments | Accuracy | Precision | Recall | F1-Score |
 |-------|-------|-------|-------|-------|
-| ResNet18-frozen | 0.7991 | 0.8233 | 0.7948 | 0.7888 |
-| ResNet18-fine-tuning | **0.9282** | 0.9310 | **0.9202** | 0.9179 |
-| ShuffleNetV2-fine-tuning | 0.8799 | 0.8950 | 0.8781 | 0.8767 |
-| ShuffleNetV2-KD | 0.9224 | **0.9348** | 0.9193 | **0.9187** |
+| ResNet18-frozen (11.25M) | 0.7991 | 0.8233 | 0.7948 | 0.7888 |
+| ResNet18-fine-tuning (11.25M) | **0.9282** | 0.9310 | **0.9202** | 0.9179 |
+| ShuffleNetV2-fine-tuning (0.5M) | 0.8799 | 0.8950 | 0.8781 | 0.8767 |
+| ShuffleNetV2-KD (0.5M) | 0.9224 | **0.9348** | 0.9193 | **0.9187** |
 
 ## DEMO
 
